@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.sln
+*.vcxproj*
+*.user
+
+# compiled programs
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.o
+error_test
+precision_test
+
+# program output saved in the top folder (the reference copies are in results/)
+/*_output*.txt
+
+# Word lock files
+~$*
+
+# local drafts (the published paper is in paper/)
+/docs/

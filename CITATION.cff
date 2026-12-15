@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Error Estimates for Riemann Sums, the Trapezoid Rule and Simpson's Rule: An Elementary Proof and a Numerical Check in C++"
+authors:
+  - given-names: Alex
+    family-names: Yang
+version: "1.0.0"
+license: MIT
+abstract: >-
+  A paper and two C++ programs. With tools from first-year calculus only,
+  the paper proves the error formulas of the left and right Riemann sums,
+  the trapezoid rule and Simpson's rule, and finds the limits of n^p times
+  the error. One program checks the rates and the constants; the other
+  shows where the precision of float and double stops the theory from
+  describing the computation. An AI assistant (Claude, made by Anthropic)
+  wrote the two programs and drafted most of the text; the statement on
+  the use of AI in the paper and in the README gives the details.
+keywords:
+  - numerical integration
+  - Riemann sum
+  - trapezoid rule
+  - Simpson's rule
+  - error estimate
+  - floating-point arithmetic
